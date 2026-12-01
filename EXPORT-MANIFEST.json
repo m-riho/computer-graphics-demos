@@ -222,6 +222,70 @@
       "sha256": "0ac286284481534490bd5d05528c1b33ee99caad8e9ab3c26db0998e4c002946"
     },
     {
+      "path": "components/raytracing/BvhConstructionLab.vue",
+      "sha256": "766aeea0d2e88221bb0544676aa033a25d70946d233cf5aa7248096cf958aaee"
+    },
+    {
+      "path": "components/raytracing/catalog.ts",
+      "sha256": "41798fb05c9d8181eda8de58a4bb65fedf9c22e5f44c4988c2f3d18b5c065a23"
+    },
+    {
+      "path": "components/raytracing/GILab.vue",
+      "sha256": "fe41575aaf25fb35fe2ba861b7938e68df8d07d856769dc9ef219216b260466a"
+    },
+    {
+      "path": "components/raytracing/IntersectionLab.vue",
+      "sha256": "0717cdcdb5bf580459558eaaec9d72fc1713277d5cfdbed2fa4e01b73df127e2"
+    },
+    {
+      "path": "components/raytracing/lab.css",
+      "sha256": "f68c7ebfcf47ce2d05d4e260ddda0206ed62a1e809bc1a03019e168115190675"
+    },
+    {
+      "path": "components/raytracing/LabRange.vue",
+      "sha256": "776b2df55763b312a6124aa93d5eb69ae3d0ca75a938138a7323a55e34fba3dd"
+    },
+    {
+      "path": "components/raytracing/LightLab.vue",
+      "sha256": "c70b01dfc519576ec82963e4dbcfecdd838a8fbbb5224430d0b82b2ec68ab88e"
+    },
+    {
+      "path": "components/raytracing/OpticsLab.vue",
+      "sha256": "ec90e82e1d0c2e216c0c3ec999702b4363251cd25418b0e5a69d342197e34d57"
+    },
+    {
+      "path": "components/raytracing/ProcessLab.vue",
+      "sha256": "a85874e4d8890e4156bad223de0c7be4c2437956ca76fc76b2d339c68a6da08e"
+    },
+    {
+      "path": "components/raytracing/ProcessScene.vue",
+      "sha256": "efcb5849d81cabcf75248118f72402ace96a71e49cb64feacaecb551433a77f6"
+    },
+    {
+      "path": "components/raytracing/RayLab.vue",
+      "sha256": "6594e2293313d8664eab233622b5c1d11477523b5ab9b3fe8feafe950e76abe7"
+    },
+    {
+      "path": "components/raytracing/raytracing-registry.ts",
+      "sha256": "1e1ded4e795fef413e558ea45789e8685debb5213493ac13e276955e7315912b"
+    },
+    {
+      "path": "components/raytracing/RecursiveLab.vue",
+      "sha256": "7dd5858dca2c80ff5e25a13cff4ad6bf551195707f2b0ed034f53aa86b89522b"
+    },
+    {
+      "path": "components/raytracing/ReflectionLab.vue",
+      "sha256": "f19f4a2a3411538f4e97f0150700a93030a203ab5660dcb10baaf186251baf52"
+    },
+    {
+      "path": "components/raytracing/ShadowMappingLab.vue",
+      "sha256": "93622a15f04d8810861321b27c97cf48ed1ba6411b9dee4d1f6dacd73697e19c"
+    },
+    {
+      "path": "components/raytracing/TriangleMethodsLab.vue",
+      "sha256": "f022d818deb114887244f081859e8bd9e11e6cde13136d42f17f6c6a4d9d5cae"
+    },
+    {
       "path": "components/shading/AdvancedExplorer.vue",
       "sha256": "8a019af52b154f3de9e73fd9166da20475d712ae45fb5f38d0cd5a191fa5f619"
     },
@@ -646,6 +710,70 @@
       "sha256": "1ac59a7666e1de82743cee2330653a23b2f0bc031431f050d3aa3db4fb08c779"
     },
     {
+      "path": "examples/08-raytracing/bvh-construction.ts",
+      "sha256": "878d1d77e655f5614bb1a8f75c6a89d83c0251d195afbb0f4b402b03bee6129f"
+    },
+    {
+      "path": "examples/08-raytracing/bvh.ts",
+      "sha256": "024cb99fb3b7482b0ab7898fdb6b166855018cb260468426a4b7725f616286f8"
+    },
+    {
+      "path": "examples/08-raytracing/global-illumination.ts",
+      "sha256": "3f5fc4da7aaef1bfabeede5870647e190cf92bb63a68999a241c61e3c54ed8af"
+    },
+    {
+      "path": "examples/08-raytracing/moller-trumbore.ts",
+      "sha256": "fd553146c4754d6d19bc08635715668e29f0a0a23ff9123e73ebd364676a79f4"
+    },
+    {
+      "path": "examples/08-raytracing/point-area-light.ts",
+      "sha256": "e24a30fcc386e1379bf5a28dde213d893ab0d35789911ba37808ed37aa942347"
+    },
+    {
+      "path": "examples/08-raytracing/process-visualizer.ts",
+      "sha256": "5529edbf14f63199d56c250a3ac071b7119d0ca9638858b5e71e0fefb5e276b9"
+    },
+    {
+      "path": "examples/08-raytracing/ray-casting.ts",
+      "sha256": "1f72c20455fe9204b67e4852c2b3cd93f72ec10a13319f3fb98cba24043c473b"
+    },
+    {
+      "path": "examples/08-raytracing/ray-sphere.ts",
+      "sha256": "0993812295577755dbb249ca82e6eb157be02e3cbc9bd056637d9d30d505eff0"
+    },
+    {
+      "path": "examples/08-raytracing/ray-triangle.ts",
+      "sha256": "d9b8a79544e7d2bdf909eaf123cbc1e43433621fa23acac2709ee7b14a2a588d"
+    },
+    {
+      "path": "examples/08-raytracing/recursive-tracing.ts",
+      "sha256": "3720ce455578d5bcc1912ba1ddf3226a94e0c7c011b426a313ff05e584e4e64a"
+    },
+    {
+      "path": "examples/08-raytracing/reflection-refraction.ts",
+      "sha256": "44ae43eba894a260b6822d9d5265129bd62d1d0bf72d95ed23027e3ee15ea6b6"
+    },
+    {
+      "path": "examples/08-raytracing/reflection.ts",
+      "sha256": "073b36bce8faa43310199970392ba7f1382b31b2f1d42c5125d0a7e20acf8e23"
+    },
+    {
+      "path": "examples/08-raytracing/shadow-mapping.ts",
+      "sha256": "57e3799e5629319d32c94b8889482fb8b797388a7106ba10ab39a219bea0e8e0"
+    },
+    {
+      "path": "examples/08-raytracing/shadow-ray.ts",
+      "sha256": "826817aef682decb5d1fb1fa63a5c5ec727876a748ecd82f77c113958c8e25fa"
+    },
+    {
+      "path": "examples/08-raytracing/triangle-cross-product.ts",
+      "sha256": "07f9e1685e31a8b153adf5f5199eab0b5bee834e4cd17524f5edf4826308c38c"
+    },
+    {
+      "path": "examples/08-raytracing/umbra-penumbra.ts",
+      "sha256": "9deb11cc92c9879f31f4df8fc3a2971bd28ae20e9e15864a67f261b2d0b85d8e"
+    },
+    {
       "path": "LICENSE",
       "sha256": "6d410e809e04ecb61ed590241d3eb7353ddb3beca01854ca7d9d156e8c7907f4"
     },
@@ -655,7 +783,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "94e44ff3b1a2e3200dd206aad5634651653f6bbc3d1999755605b1754892a359"
+      "sha256": "4476b2ddc5f54b839f6aa313a11aa280143704ff727f89447419201c63c02377"
     },
     {
       "path": "packages/cg-algorithms/package.json",
@@ -786,6 +914,38 @@
       "sha256": "81a338a30b9b83a4bd16c1e67a64570c515bdf1865edf1c532fd87e84b7354e1"
     },
     {
+      "path": "packages/cg-algorithms/src/raytracing-bvh-construction.ts",
+      "sha256": "0b3f2b543daa0a315fe16834816b916987da3c251759fb479cfc08ba5dd0f986"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-bvh.ts",
+      "sha256": "1e7e671dddf95a3987025857da553fce60f7fee8156e55659435a5045763284d"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-gi.ts",
+      "sha256": "aebcc6ecc4528f67c95b84389cf44dbd9341625ef36ee7dfa33c0db55657e9ab"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-intersections.ts",
+      "sha256": "63e0207032a638c1f0bbfa99c16ed9fb516c2871591bbf6e605acd83f3268d1f"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-optics.ts",
+      "sha256": "0b19de6913d65947357048ef993b03d4498209e4ee36fa2e9869e82cd8d14646"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-process.ts",
+      "sha256": "4677483c033a67f5baffe99a852f6df30f166a610e52b9edfbcb39abafeccc4c"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-recursive.ts",
+      "sha256": "0e7c0b6347636f7b782395eb1101ac8baffd2b136b9c81d5fa256cf8acb090b1"
+    },
+    {
+      "path": "packages/cg-algorithms/src/raytracing-shadows.ts",
+      "sha256": "e3ec4062cc0b202714d412fcd350945b9ed749dcf76df5ba21207ed7d0a57c1e"
+    },
+    {
       "path": "packages/cg-algorithms/src/sampling-theorem.ts",
       "sha256": "3e26932876f4e5b16736bcea126b5bc062dc11fc52ea793cce1ec57cc4b96989"
     },
@@ -867,7 +1027,7 @@
     },
     {
       "path": "packages/cg-algorithms/src/visibility-rays.ts",
-      "sha256": "b30fd86fa49ffa65f7b70898f507e1e7489b777c4d958330c0576c8bda72db46"
+      "sha256": "d93b8548d169a513d3f8aabbc7e0a3043608376a7abf61ef78960762956b25fb"
     },
     {
       "path": "packages/cg-algorithms/src/visibility-wave.ts",
@@ -891,7 +1051,7 @@
     },
     {
       "path": "public-site/src/App.vue",
-      "sha256": "2b807622f130143fac0d888ad778ae9b0efee2bf6b8f198d15c86b74941e4f1b"
+      "sha256": "3afa9e9edc823479f3d1c6e29f0da280efc25a2bd9be89bbe79cb0d09b72595c"
     },
     {
       "path": "public-site/src/main.ts",
@@ -903,11 +1063,11 @@
     },
     {
       "path": "public-site/src/session-model.ts",
-      "sha256": "b603c5cfe1168dc3957789b41eff7c3b999a5815835af8c64fbf9b5ca5c3c184"
+      "sha256": "2c696a825d696aa59c64c1716cc6d0456205467ede2087adff0a3d390a31d2ed"
     },
     {
       "path": "public-site/src/sessions.ts",
-      "sha256": "cc391c129f07faf710a2f13e301aeaaba64c07c3739a3d6b9d866ce22ea365b9"
+      "sha256": "447e6f5b2c8310c19b2b4a380c9f45a1a023921fdce7c15058b77b9c80857277"
     },
     {
       "path": "public-site/src/sessions/02-color-image.ts",
@@ -932,6 +1092,10 @@
     {
       "path": "public-site/src/sessions/07-shading.ts",
       "sha256": "45085cb471f77a2eb618b31e19fd50ddaf5d51b500b7a47df42ee5af716c8688"
+    },
+    {
+      "path": "public-site/src/sessions/08-raytracing.ts",
+      "sha256": "94cedfb8d1da9d2d0a0917e7b1b612efcbf2ef434ffb1d8f1165188d71bce517"
     },
     {
       "path": "public-site/src/style.css",
@@ -1024,6 +1188,42 @@
     {
       "path": "scripts/public-routing.test.mjs",
       "sha256": "958aa4c8b0ca5341524df7e0fdf919b10ecaa4ee4cf14a657c4981404b51cc78"
+    },
+    {
+      "path": "scripts/raytracing-bvh-construction.test.mjs",
+      "sha256": "46b42996036ec2f480cecf73b1e417272ef671a886f8a7489535aa2158f30965"
+    },
+    {
+      "path": "scripts/raytracing-catalog.test.mjs",
+      "sha256": "be442adda39400911ddee95ebc102571fff6ae289f12e550f506de4923f38d0e"
+    },
+    {
+      "path": "scripts/raytracing-gi.test.mjs",
+      "sha256": "68c701e8e216b56ac78ba7814994a9430156e9d2cb88b7f4e18650f8172b345d"
+    },
+    {
+      "path": "scripts/raytracing-intersections-expanded.test.mjs",
+      "sha256": "9d2776af97a736a74ac7098991761fb3d77bc0a340e6e20fd1133a7fa5957364"
+    },
+    {
+      "path": "scripts/raytracing-labs.test.mjs",
+      "sha256": "b00d298801e63376783950bfccf5a240fbaf8b40e2e2ad4482d96962dc642e16"
+    },
+    {
+      "path": "scripts/raytracing-optics-expanded.test.mjs",
+      "sha256": "ed3809024d323743caef1169c0d6263ee8586e7e8e2bbaf021bb2055b5f11579"
+    },
+    {
+      "path": "scripts/raytracing-process.test.mjs",
+      "sha256": "9520b7355b9a9fc232d72dea5dfe6de3f27a5580221926a20e4aa5484020aa6e"
+    },
+    {
+      "path": "scripts/raytracing-shadows-expanded.test.mjs",
+      "sha256": "49cd98aa66851f7ae93732d9fe7c257c76f2d9d2060eac1f2ee233209e2c6b87"
+    },
+    {
+      "path": "scripts/raytracing-triangle-methods.test.mjs",
+      "sha256": "f8157ddc689af756db28d5829df66d4c8e65180965c61d48571a722e02c6499c"
     },
     {
       "path": "scripts/sampling-theorem.test.mjs",

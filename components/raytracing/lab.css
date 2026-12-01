@@ -1,0 +1,29 @@
+.raytracing-demo {
+  width:100%; min-width:0; max-width:52rem; margin-inline:auto;
+  font:normal 1rem/1.5 system-ui,sans-serif; color:#243b52; box-sizing:border-box;
+}
+.raytracing-demo *, .raytracing-demo *::before, .raytracing-demo *::after { box-sizing:border-box; }
+.raytracing-demo .lab-controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap:.55rem 1rem; margin:0 0 .8rem; }
+.raytracing-demo .lab-range { display:flex; flex-direction:column; text-align:left; gap:.15rem; }
+.raytracing-demo .lab-range > span,.raytracing-demo .lab-select,.raytracing-demo .lab-check { font-size:.9rem; font-weight:600; }
+.raytracing-demo .lab-range > span { display:flex; justify-content:space-between; gap:.4rem; }
+.raytracing-demo .lab-value { color:#155b89; font-variant-numeric:tabular-nums; }
+.raytracing-demo input[type=range] { width:100%; min-width:0; margin:0; height:1.6rem; accent-color:#246e9f; cursor:pointer; }
+.raytracing-demo .lab-check,.raytracing-demo .lab-select { display:flex; align-items:center; gap:.6rem; }
+.raytracing-demo .lab-select select,.raytracing-demo .lab-reset { padding:.38rem .75rem; font:inherit; border:1px solid #9ab4c9; border-radius:.4rem; background:#fff; color:#244e70; cursor:pointer; }
+.raytracing-demo .lab-figure,.raytracing-demo .lab-tree,.raytracing-demo .lab-render { display:block; width:100%; height:auto; margin:0 auto; background:#f5f9fc; border:1px solid #c5d6e4; border-radius:.6rem; }
+.raytracing-demo .lab-figure { max-height:23rem; }
+.raytracing-demo .lab-tree { max-height:9rem; margin-top:.35rem; }
+.raytracing-demo .lab-render { max-width:40rem; }
+.raytracing-demo svg text { font:15px system-ui,sans-serif; fill:#29465e; }
+.raytracing-demo .lab-axis { stroke:#617e94; stroke-width:2; }
+.raytracing-demo .lab-facts { display:flex; flex-wrap:wrap; align-items:center; gap:.28rem 1rem; margin:.75rem 0 0; padding:.5rem .7rem; background:#eaf3fa; border-left:3px solid #377aa6; font-size:.92rem; text-align:left; }
+.raytracing-demo .lab-note { font-size:.88rem; line-height:1.55; margin:.45rem 0 .6rem; text-align:left; color:#455f73; }
+.raytracing-demo .lab-reset { font-size:.88rem; }
+@media(max-width:480px) {
+  .raytracing-demo .lab-controls { grid-template-columns:1fr; gap:.25rem; }
+  .raytracing-demo input[type=range] { height:1.8rem; }
+  .raytracing-demo .lab-reset { min-height:2.5rem; }
+}
+.raytracing-demo .lab-select { flex-wrap:wrap; }
+.raytracing-demo .lab-select select { max-width:100%; }

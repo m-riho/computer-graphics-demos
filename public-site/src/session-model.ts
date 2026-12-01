@@ -2,6 +2,9 @@ import type {Component} from 'vue'
 
 export interface Topic {
   id:string
+  number?:string
+  part?:number
+  minutes?:number
   priority?:boolean
   slideReference?:string
   studyMode?:string
