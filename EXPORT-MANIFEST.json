@@ -227,7 +227,7 @@
     },
     {
       "path": "components/raytracing/catalog.ts",
-      "sha256": "41798fb05c9d8181eda8de58a4bb65fedf9c22e5f44c4988c2f3d18b5c065a23"
+      "sha256": "ec3e0ca6c0b371877b601fb19bbcf0dfce7c07a821ec818c4c12eac833152986"
     },
     {
       "path": "components/raytracing/GILab.vue",
@@ -263,7 +263,7 @@
     },
     {
       "path": "components/raytracing/RayLab.vue",
-      "sha256": "6594e2293313d8664eab233622b5c1d11477523b5ab9b3fe8feafe950e76abe7"
+      "sha256": "481e1e1ddffd22d4f41a2423d6f5616f4dc14b237feccff30047aa0d51efd4f9"
     },
     {
       "path": "components/raytracing/raytracing-registry.ts",
@@ -280,6 +280,10 @@
     {
       "path": "components/raytracing/ShadowMappingLab.vue",
       "sha256": "93622a15f04d8810861321b27c97cf48ed1ba6411b9dee4d1f6dacd73697e19c"
+    },
+    {
+      "path": "components/raytracing/SlabLab.vue",
+      "sha256": "b329ef7fd33dfc3a8fa3238f54699ca0a58c668da36329c17299c5a7cb6a746f"
     },
     {
       "path": "components/raytracing/TriangleMethodsLab.vue",
@@ -766,6 +770,10 @@
       "sha256": "826817aef682decb5d1fb1fa63a5c5ec727876a748ecd82f77c113958c8e25fa"
     },
     {
+      "path": "examples/08-raytracing/slab.ts",
+      "sha256": "cf78438389d1216f0669f86639c0650405017acd61577e812e2124fa1491d5cb"
+    },
+    {
       "path": "examples/08-raytracing/triangle-cross-product.ts",
       "sha256": "07f9e1685e31a8b153adf5f5199eab0b5bee834e4cd17524f5edf4826308c38c"
     },
@@ -919,7 +927,7 @@
     },
     {
       "path": "packages/cg-algorithms/src/raytracing-bvh.ts",
-      "sha256": "1e7e671dddf95a3987025857da553fce60f7fee8156e55659435a5045763284d"
+      "sha256": "3803b4ae403a7823e7e72676f2bc555b572e58e1347606eca7cede6fd284173f"
     },
     {
       "path": "packages/cg-algorithms/src/raytracing-gi.ts",
@@ -1095,7 +1103,7 @@
     },
     {
       "path": "public-site/src/sessions/08-raytracing.ts",
-      "sha256": "94cedfb8d1da9d2d0a0917e7b1b612efcbf2ef434ffb1d8f1165188d71bce517"
+      "sha256": "df4874ae01f4c2a4de656e1efc75e7e07d36260066920a5a70509ff900b7e661"
     },
     {
       "path": "public-site/src/style.css",
@@ -1195,7 +1203,7 @@
     },
     {
       "path": "scripts/raytracing-catalog.test.mjs",
-      "sha256": "be442adda39400911ddee95ebc102571fff6ae289f12e550f506de4923f38d0e"
+      "sha256": "6ac56235d07af4567a478964e7d6237e604277c2c54d88a7503c67dcff929fec"
     },
     {
       "path": "scripts/raytracing-gi.test.mjs",
@@ -1220,6 +1228,10 @@
     {
       "path": "scripts/raytracing-shadows-expanded.test.mjs",
       "sha256": "49cd98aa66851f7ae93732d9fe7c257c76f2d9d2060eac1f2ee233209e2c6b87"
+    },
+    {
+      "path": "scripts/raytracing-slab.test.mjs",
+      "sha256": "1e0eecd37807115b7ec2de89e1ce87bcaf13466570a68e4db414c25d2d0286a2"
     },
     {
       "path": "scripts/raytracing-triangle-methods.test.mjs",

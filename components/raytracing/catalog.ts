@@ -19,7 +19,7 @@ export const raytracingCatalog = [
   },
   {
     id:'shadow-ray', number:'D03', english:'Shadow Ray Explorer', title:'点光源までの遮蔽を判定する',
-    priority:true, studyMode:'授業内', slideReference:'第8回 p.18–24', part:4, minutes:4,
+    priority:true, studyMode:'授業内', slideReference:'第8回 p.18–25', part:4, minutes:4,
     question:'レイが光源の奥で物体に当たると、表面点は影になるでしょうか。',
     purpose:'Shadow Rayで調べる距離の範囲を確認します。',
     operation:'表面点と光源のxをともに0にし、遮蔽球を光源より高く動かします。',
@@ -28,7 +28,7 @@ export const raytracingCatalog = [
   },
   {
     id:'shadow-mapping', number:'D04', english:'Shadow Mapping Explorer', title:'光源から測った二つの深度を比べる',
-    priority:true, studyMode:'授業内', slideReference:'第8回 p.25–34', part:5, minutes:6,
+    priority:true, studyMode:'授業内', slideReference:'第8回 p.26–35', part:5, minutes:6,
     question:'同じ床面を測っても、テクセル中心とPで深度がずれるのはなぜでしょうか。',
     purpose:'保存深度、床の点の深度、比較のバイアスを対応させます。',
     operation:'光源視点と解像度を変え、バイアス・PCFの有無とフィルタ幅を調整します。',
@@ -37,7 +37,7 @@ export const raytracingCatalog = [
   },
   {
     id:'ray-casting', number:'D05', english:'Ray Casting Explorer', title:'画素を通る一次レイを追う',
-    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.35–41', part:6, minutes:3,
+    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.36–42', part:6, minutes:3,
     question:'一本のレイが二つの球を通ると、どちらが画素に映るでしょうか。',
     purpose:'画素、一次レイ、可視物体の対応を確認します。',
     operation:'21画素の中から調べる画素を選びます。',
@@ -46,7 +46,7 @@ export const raytracingCatalog = [
   },
   {
     id:'ray-sphere', number:'D06', english:'Ray–Sphere Intersection', title:'球との交点を二次方程式で求める',
-    priority:true, studyMode:'授業内', slideReference:'第8回 p.42–46', part:7, minutes:5,
+    priority:true, studyMode:'授業内', slideReference:'第8回 p.43–47', part:7, minutes:5,
     question:'球の内部からレイを出すと、二つの根の符号はどうなるでしょうか。',
     purpose:'判別式・根の個数・最近の正の根を図と結び付けます。',
     operation:'レイの高さを球の半径にそろえ、次に始点を球の中心へ移します。',
@@ -55,7 +55,7 @@ export const raytracingCatalog = [
   },
   {
     id:'ray-triangle', number:'D07', english:'Ray–Triangle Intersection', title:'重心座標で三角形の内外を調べる',
-    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.47–51', part:7, minutes:4,
+    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.48–52', part:7, minutes:4,
     question:'平面上の点が辺をまたぐと、重心座標にどんな変化が起きるでしょうか。',
     purpose:'平面との交点から三角形の内外を判定します。',
     operation:'レイのxとyを変え、交点を三角形の頂点・辺・外へ移します。',
@@ -64,7 +64,7 @@ export const raytracingCatalog = [
   },
   {
     id:'bvh', number:'D08', english:'BVH Explorer', title:'BVHの木と外接箱をたどる',
-    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.52–59', part:8, minutes:4,
+    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.53–60', part:8, minutes:4,
     question:'レイが上位の箱を外れたとき、何個の球を調べずに済むでしょうか。',
     purpose:'枝刈りと球・箱それぞれの交差判定回数を結び付けます。',
     operation:'レイの高さを変え、表示する箱の階層を根から葉まで順に切り替えます。',
@@ -73,7 +73,7 @@ export const raytracingCatalog = [
   },
   {
     id:'reflection', number:'D09', english:'Reflection', title:'反射の法線成分と接線成分を調べる',
-    priority:false, studyMode:'自習', slideReference:'第8回 p.60–62', part:9, minutes:3,
+    priority:false, studyMode:'自習', slideReference:'第8回 p.61–63', part:9, minutes:3,
     question:'法線が傾くと反射方向はどう変わるでしょうか。',
     purpose:'DとNを操作し、反射式の成分を図と結びつけます。',
     operation:'入射方向と平面の傾きを変えます。', observe:'法線成分が反転し、接線成分が保存されます。',
@@ -81,7 +81,7 @@ export const raytracingCatalog = [
   },
   {
     id:'reflection-refraction', number:'D10', english:'Reflection / Refraction', title:'物質の境界で光が進む方向を調べる',
-    priority:true, studyMode:'授業内', slideReference:'第8回 p.63–69', part:9, minutes:5,
+    priority:true, studyMode:'授業内', slideReference:'第8回 p.64–70', part:9, minutes:5,
     question:'ガラスから空気へ進む光は、大きな入射角でどこへ向かうでしょうか。',
     purpose:'反射・屈折方向と全反射を同じ境界面で比較します。',
     operation:'透明体から空気へ向かう設定に切り替え、臨界角の前後を調べます。',
@@ -90,7 +90,7 @@ export const raytracingCatalog = [
   },
   {
     id:'recursive-tracing', number:'D11', english:'Recursive Ray Tracing', title:'再帰深さで映り込みを変える',
-    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.70–78', part:10, minutes:4,
+    priority:false, studyMode:'オンデマンド', slideReference:'第8回 p.71–79', part:10, minutes:4,
     question:'ガラスに入ったレイが外へ出るには、再帰深さはいくつ必要でしょうか。',
     purpose:'再帰深さと鏡面反射像の変化を比較します。',
     operation:'深さ0、1、2、4で同じシーンを計算します。',
@@ -99,7 +99,7 @@ export const raytracingCatalog = [
   },
   {
     id:'process-visualizer', number:'D12', english:'Ray Tracing Process Visualizer', title:'3Dでレイと色の戻りを追う',
-    priority:true, studyMode:'授業内', slideReference:'第8回 p.70–76', part:10, minutes:8,
+    priority:true, studyMode:'授業内', slideReference:'第8回 p.71–77', part:10, minutes:8,
     question:'交点で次に必要なレイを予測できますか。',
     purpose:'一次レイから再帰の戻り値、画素確定までを一連の計算として追います。',
     operation:'再生すると交点で止まります。必要なレイを複数選択して予測を確定し、続けます。',
@@ -108,7 +108,7 @@ export const raytracingCatalog = [
   },
   {
     id:'global-illumination', number:'D13', english:'Global Illumination', title:'直接光・鏡面経路・拡散間接光を比べる',
-    priority:false, studyMode:'自習', slideReference:'第8回 p.79–83', part:11, minutes:4,
+    priority:false, studyMode:'自習', slideReference:'第8回 p.80–84', part:11, minutes:4,
     question:'鏡面の再帰を深くするだけで、壁の色は床に映るでしょうか。',
     purpose:'追加する光路の種類によって画像が変わることを確かめます。',
     operation:'同じシーンの3つの計算を比較し、拡散方向のサンプル数を変えます。',
@@ -117,7 +117,7 @@ export const raytracingCatalog = [
   },
   {
     id:'triangle-cross-product', number:'D14', english:'Cross Product Inside Test', title:'外積で三角形の内外を判定する',
-    priority:false, studyMode:'自習', slideReference:'第8回 p.49–50 関連', part:7, minutes:5,
+    priority:false, studyMode:'自習', slideReference:'第8回 p.50–51 関連', part:7, minutes:5,
     question:'点が辺を越えると、どの外積の符号が変わるでしょうか。',
     purpose:'3辺の向きと外積の符号を対応させて、点の内外を判断します。',
     operation:'点Pをドラッグし、辺AB・BC・CAの順に計算を進めます。頂点順も反転してみます。',
@@ -126,7 +126,7 @@ export const raytracingCatalog = [
   },
   {
     id:'moller-trumbore', number:'D15', english:'Möller–Trumbore Intersection', title:'Möller–Trumbore法の計算を追う',
-    priority:false, studyMode:'発展', slideReference:'第8回 p.51 関連', part:7, minutes:6,
+    priority:false, studyMode:'発展', slideReference:'第8回 p.52 関連', part:7, minutes:6,
     question:'u・vが三角形内部を示していても、レイが当たらないのはどんな場合でしょうか。',
     purpose:'外積・内積からt・u・vを求め、三角形の内外とレイの前後を区別します。',
     operation:'始点・方向・頂点を動かし、E₁/E₂、det、u、v、tの順に数値を確認します。',
@@ -135,12 +135,21 @@ export const raytracingCatalog = [
   },
   {
     id:'bvh-construction', number:'D16', english:'BVH Construction', title:'物体を分けてBVHの木を作る',
-    priority:false, studyMode:'自習', slideReference:'第8回 p.52–59 関連', part:8, minutes:6,
+    priority:false, studyMode:'自習', slideReference:'第8回 p.53–60 関連', part:8, minutes:6,
     question:'物体を動かすと、分割する軸や木の形はどう変わるでしょうか。',
     purpose:'物体群を分割し、外接箱を階層化するBVH構築の手順を理解します。',
     operation:'物体配置・分割軸・葉の物体数を変え、1ステップずつ箱と木の生成を追います。',
     observe:'左右の物体集合は分かれますが、それらを囲む箱は重なる場合があります。',
     explanation:'空間を8分割する8分木と区別し、物体の中心を軸に沿って並べて二分するBVHを作ります。',
+  },
+  {
+    id:'slab', number:'D17', english:'Ray–AABB Slab Method', title:'Slab法を1軸とXYZの区間で調べる',
+    priority:false, studyMode:'自習', slideReference:'第8回 p.56–57', part:8, minutes:6,
+    question:'各軸では通過できても、箱には当たらないのはどんな場合でしょうか。',
+    purpose:'1軸の入口・出口と、XYZの共通区間からレイと箱の交差を判断します。',
+    operation:'始点・方向・箱を動かし、X・Y・Zを切り替えます。tを動かして図と区間を対応させます。',
+    observe:'入口の最大値と出口の最小値を取り、最後に前方t≥0の範囲へ絞ります。',
+    explanation:'Slabは2つの平行な境界面の間の領域です。3軸すべてを同時に満たすtの共通区間を求めます。',
   },
 ] as const
 export type RaytracingDemoId = typeof raytracingCatalog[number]['id']

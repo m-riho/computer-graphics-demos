@@ -12,25 +12,60 @@ export const bvhScene: NamedSphere[] = [
   {id:'G',center:[5.4,-1.8,0],radius:.51}, {id:'H',center:[6.8,-.7,0],radius:.58},
 ]
 
-/** 軸ごとの進入・退出区間を共通部分に絞る。平行ならその軸での内外だけを見る。 */
-export function slabInterval(ray: Ray, bounds: Bounds): [number,number] | null {
-  if (![...ray.origin,...ray.direction].every(Number.isFinite) || ray.direction.every(value=>value===0)) return null
-  let enter = 0
-  let exit = Infinity
-  for (let axis=0; axis<3; axis++) {
-    const origin = ray.origin[axis]
-    const direction = ray.direction[axis]
-    if (direction === 0) {
-      if (origin < bounds.min[axis] || origin > bounds.max[axis]) return null
-      continue
+export type SlabRange = [number, number]
+export interface SlabAxisDetails {
+  axis: number
+  origin: number
+  direction: number
+  min: number
+  max: number
+  planeTimes: SlabRange | null
+  interval: SlabRange | null
+  status: 'bounded' | 'parallel-inside' | 'parallel-outside'
+}
+export interface SlabDetails {
+  valid: boolean
+  axes: SlabAxisDetails[]
+  lineInterval: SlabRange | null
+  rayInterval: SlabRange | null
+}
+
+/** 1軸ずつ境界面とのtを求め、XYZと前方区間の共通部分を返す。
+ * 境界に触れる場合（入口=出口）も交差に含める。
+ * D_i=0を除算せず、slab内なら全実数、外なら空集合とする。
+ */
+export function slabIntersectionDetails(ray: Ray, bounds: Bounds): SlabDetails {
+  const invalid: SlabDetails = { valid:false, axes:[], lineInterval:null, rayInterval:null }
+  if (![...ray.origin,...ray.direction,...bounds.min,...bounds.max].every(Number.isFinite)) return invalid
+  if (bounds.min.some((value,axis)=>value>bounds.max[axis])) return invalid
+  const axes: SlabAxisDetails[] = [0,1,2].map(axis=>{
+    const origin=ray.origin[axis], direction=ray.direction[axis]
+    const min=bounds.min[axis], max=bounds.max[axis]
+    if (direction===0) {
+      const inside=origin>=min && origin<=max
+      return { axis,origin,direction,min,max,planeTimes:null,
+        interval:inside?[-Infinity,Infinity]:null,
+        status:inside?'parallel-inside':'parallel-outside' }
     }
-    const a = (bounds.min[axis] - origin) / direction
-    const b = (bounds.max[axis] - origin) / direction
-    enter = Math.max(enter, Math.min(a,b))
-    exit = Math.min(exit, Math.max(a,b))
-    if (enter > exit) return null
+    const a=(min-origin)/direction, b=(max-origin)/direction
+    return { axis,origin,direction,min,max,planeTimes:[a,b],interval:[Math.min(a,b),Math.max(a,b)],status:'bounded' }
+  })
+  if (ray.direction.every(value=>value===0)) return {...invalid,axes}
+  let enter=-Infinity, exit=Infinity
+  for (const axis of axes) {
+    if (!axis.interval) return { valid:true,axes,lineInterval:null,rayInterval:null }
+    enter=Math.max(enter,axis.interval[0])
+    exit=Math.min(exit,axis.interval[1])
   }
-  return [enter,exit]
+  const lineInterval: SlabRange | null=enter<=exit?[enter,exit]:null
+  const forwardEnter=Math.max(0,enter)
+  const rayInterval: SlabRange | null=lineInterval && forwardEnter<=exit?[forwardEnter,exit]:null
+  return { valid:true,axes,lineInterval,rayInterval }
+}
+
+/** 既存のBVH探索用API。t ≥ 0との共通区間だけを返す。 */
+export function slabInterval(ray: Ray, bounds: Bounds): SlabRange | null {
+  return slabIntersectionDetails(ray,bounds).rayInterval
 }
 
 /** 球の半径も含めた軸平行外接箱（AABB）。 */

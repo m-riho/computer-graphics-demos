@@ -49,6 +49,9 @@ import constructionCore from '../../../packages/cg-algorithms/src/raytracing-bvh
 import constructionExample from '../../../examples/08-raytracing/bvh-construction.ts?raw'
 import { runExample as runConstruction } from '../../../examples/08-raytracing/bvh-construction.ts'
 
+import slabExample from '../../../examples/08-raytracing/slab.ts?raw'
+import { runExample as runSlab } from '../../../examples/08-raytracing/slab.ts'
+
 type CodeEntry = Pick<Topic, 'example' | 'run' | 'coreName' | 'core' | 'think'>
 
 const shadowCore = { coreName: 'raytracing-shadows.ts', core: shadows }
@@ -57,6 +60,7 @@ const intersectionCore = {
   core: `${intersections}\n\n${rays}`,
 }
 const codeById: Record<RaytracingDemoId, CodeEntry> = {
+  slab: {example:slabExample,run:runSlab,coreName:'raytracing-bvh.ts',core:bvh,think:'方向成分が0のとき、この軸は全体の交差判定にどう影響するでしょうか。'},
   'bvh-construction': {example:constructionExample,run:runConstruction,coreName:'raytracing-bvh-construction.ts / raytracing-bvh.ts',core:`${constructionCore}\n${bvh}`,think:'左右の箱が重なっていても、物体集合は正しく分かれているでしょうか。'},
   'triangle-cross-product': {...intersectionCore,example:crossDemo,run:runCrossDemo,think:'頂点順を反転すると、外積と法線はそれぞれどう変化するでしょうか。'},
   'moller-trumbore': {...intersectionCore,example:mtDemo,run:runMtDemo,think:'detが負の場合と、ほぼ0の場合では、意味がどのように異なるでしょうか。'},
@@ -116,7 +120,7 @@ export const session08: CourseSession = {
   number: 8,
   date: '2026年12月4日',
   title: 'レンダリングその3：影とレイトレーシング',
-  description: '光源への可視性、レイと物体の交差、反射と屈折を16の実験で確かめます。',
+  description: '光源への可視性、レイと物体の交差、反射と屈折を17の実験で確かめます。',
   topics: raytracingDemos.map(demo => ({
     ...codeById[demo.id],
     id: demo.id,
@@ -144,7 +148,7 @@ export const session08: CourseSession = {
     {
       title: 'レイが最初に当たる場所を求める',
       description: '一次レイの交点を求め、箱で候補を絞ると判定回数がどう変わるか確かめます。',
-      topicIds: ['ray-casting', 'ray-sphere', 'ray-triangle', 'triangle-cross-product', 'moller-trumbore', 'bvh-construction', 'bvh'],
+      topicIds: ['ray-casting', 'ray-sphere', 'ray-triangle', 'triangle-cross-product', 'moller-trumbore', 'slab', 'bvh-construction', 'bvh'],
     },
     {
       title: '反射・屈折したレイを追う',

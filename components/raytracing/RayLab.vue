@@ -9,6 +9,7 @@ import ProcessLab from './ProcessLab.vue'
 import GILab from './GILab.vue'
 import BvhConstructionLab from './BvhConstructionLab.vue'
 import TriangleMethodsLab from './TriangleMethodsLab.vue'
+import SlabLab from './SlabLab.vue'
 import './lab.css'
 
 const props = defineProps<{ topic:string }>()
@@ -22,6 +23,7 @@ const active = computed(()=>{
   if (props.topic==='process-visualizer') return ProcessLab
   if (props.topic==='global-illumination') return GILab
   if (['triangle-cross-product','moller-trumbore'].includes(props.topic)) return TriangleMethodsLab
+  if (props.topic==='slab') return SlabLab
   if (props.topic==='bvh-construction') return BvhConstructionLab
   return IntersectionLab
 })
